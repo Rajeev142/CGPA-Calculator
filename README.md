@@ -190,7 +190,7 @@ Make sure the following software is installed on your system:
 Open your terminal or command prompt and execute:
 
 ```bash
-git clone https://github.com/your-usernam/CGPA-SGPA-Calculator.git
+git clone https://github.com/Rajeev142/CGPA-Calculator.git
 ```
 
 ### 2. Navigate to the Project Directory
